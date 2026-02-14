@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up / Login - Newsmania</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+
+<body>
+  <div class="auth-container">
+    <div class="left-section">
+      <h2>Welcome To Newsmania</h2>
+      <p>Please enter your details</p>
+
+      <!-- Login Form -->
+      <div class="form-container" id="login-form">
+        <form id="login">
+          <input type="email" id="login-email" placeholder="Email address" required />
+          <input type="password" id="login-password" placeholder="Password" required />
+          <div class="remember-forgot">
+            <a href="#">Forgot password?</a>
+          </div>
+          <button type="submit">Sign in</button>
+        </form>
+
+        <p>Don't have an account? <span id="switch-to-signup" style="cursor:pointer;color:#007BFF;">Sign up</span></p>
+      </div>
+
+      <!-- Sign Up Form -->
+      <div class="form-container hidden" id="signup-form">
+        <form id="signup">
+          <input type="text" id="signup-name" placeholder="Full Name" required minlength="2" />
+          <input type="email" id="signup-email" placeholder="Email address" required />
+          <input type="tel" id="signup-phone" placeholder="Phone Number" required minlength="10" maxlength="15" />
+          <input type="password" id="signup-password" placeholder="Password" required minlength="6" />
+          <button type="submit">Sign up</button>
+        </form>
+        <!-- <button class="google-signin">Sign up with Google</button> -->
+        <p>Already have an account? <span id="switch-to-login" style="cursor:pointer;color:#007BFF;">Sign in</span></p>
+      </div>
+    </div>
+
+    <div class="right-section">
+      <img src="news-logo.avif" style="height: 100%; width: 100%;" alt="Illustration" />
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+
+</html>
